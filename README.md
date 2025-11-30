@@ -150,4 +150,4 @@ Invoke-RestMethod -Uri "http://localhost:3000/configs/featureFlag.newDashboard" 
 - Distributed consistency confirmed.
 ---
 ## 📜 License
-MIT License
+This project is licensed under the MIT License.
