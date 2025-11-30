@@ -115,6 +115,7 @@ Invoke-RestMethod -Uri "http://localhost:3000/configs/featureFlag.newDashboard" 
   -Headers @{ "Content-Type" = "application/json" } `
   -Body '{"value":"on"}'
 ```
+---
 ## 🔄 Caching Workflow
 
 **🟦 On GET:**
@@ -147,6 +148,6 @@ Invoke-RestMethod -Uri "http://localhost:3000/configs/featureFlag.newDashboard" 
 **3️⃣ GET again from both ports**
 - Both return the updated value immediately.
 - Distributed consistency confirmed.
-
+---
 ## 📜 License
 MIT License
